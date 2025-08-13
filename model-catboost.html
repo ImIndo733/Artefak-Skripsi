@@ -58,9 +58,16 @@
   </header>
 
   <main class="main" style="padding-top: 80px;">
+    <!-- Navigasi Antar Bagian -->
+    <div class="container py-3 text-center">
+      <a href="#hyperparameter" class="btn btn-primary mx-1">Hyperparameter Optimal</a>
+      <a href="#evaluasi" class="btn btn-primary mx-1">Evaluasi Model</a>
+      <a href="#shap-summary" class="btn btn-primary mx-1">SHAP Summary</a>
+      <a href="#mean-shap" class="btn btn-primary mx-1">Mean Absolute SHAP</a>
+    </div>
 
     <!-- Bagian Hasil Hyperparameter Optimal -->
-    <div class="container py-4">
+    <div class="container py-4" id="hyperparameter">
       <h3 class="mb-3">Hasil Pemilihan Hyperparameter Optimal untuk Model CatBoost</h3>
       <div class="table-responsive">
         <table class="table table-bordered table-striped text-center">
@@ -133,7 +140,7 @@
       </p>
     </div>
 
-    <div class="container py-4">
+    <div class="container py-4" id="evaluasi">
       <h3 class="mb-3">Hasil Evaluasi Model untuk Prediksi GHI t+1 hingga t+7</h3>
       <div class="table-responsive">
         <table class="table table-bordered table-striped text-center">
@@ -195,7 +202,7 @@
       </p>
     </div>
 
-    <div class="container py-4">
+    <div class="container py-4" id="shap-summary">
       <h3 class="mb-3">SHAP Summary Plot</h3>
       <div class="text-center mb-3">
         <img src="assets/img/SHAP Summary Plot.png" alt="SHAP Summary Plot" class="img-fluid rounded shadow">
@@ -208,7 +215,7 @@
       </p>
     </div>
 
-    <div class="container py-4">
+    <div class="container py-4" id="mean-shap">
       <h3 class="mb-3">Mean Absolute SHAP Value</h3>
       <div class="text-center mb-3">
         <img src="assets/img/Mean absolute SHAP Value.png" alt="Mean Absolute SHAP Value" class="img-fluid rounded shadow">
